@@ -128,7 +128,7 @@ Do not treat an individual detection confidence score as model accuracy.
 ## Author
 
 **YOUR NAME**  
-GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+GitHub: [@YOUR-USERNAME](https://github.com/jasirh.konnola)
 
 ---
 
